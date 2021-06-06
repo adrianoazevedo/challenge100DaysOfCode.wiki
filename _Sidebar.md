@@ -1,5 +1,5 @@
 * [Home](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki)
-* [12 dicas para ajudá-lo a sobreviver e prosperar](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/.Doze-dicas-para-ajudá-lo-a-sobreviver-e-prosperar
+* [12 dicas para ajudá-lo a sobreviver e prosperar](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/.Doze-dicas-para-ajudá-lo-a-sobreviver-e-prosperar)
 * 1.Faça um compromisso público
 * 2.Planeje seu desafio
 * 3.Escolha os projetos certos
