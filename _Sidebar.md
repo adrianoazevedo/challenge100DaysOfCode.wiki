@@ -6,9 +6,9 @@
 * [4.Torne seus projetos públicos](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/04.Torne-seus-projetos-p%C3%BAblicos)
 * [5.Mantenha um diário](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/05.Mantenha-um-di%C3%A1rio)
 * [6.Rastreie sua codificação](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/06.Rastreie-sua-codifica%C3%A7%C3%A3o)
-* 7.Não pule dias
-* 8.Defina um ritmo razoável
-* 9.Envolva-se com a comunidade
+* [7.Não pule dias](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/07.N%C3%A3o-pule-dias)
+* [8.Defina um ritmo razoável](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/08.Defina-um-ritmo-razo%C3%A1vel)
+* [9.Envolva-se com a comunidade](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/09.Envolva-se-com-a-comunidade)
 * 10.Refletir
 * 11.Faça várias rodadas
 * 12.Não tenha medo de falhar
