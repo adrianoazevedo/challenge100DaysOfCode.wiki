@@ -9,12 +9,12 @@
 * [7.Não pule dias](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/07.N%C3%A3o-pule-dias)
 * [8.Defina um ritmo razoável](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/08.Defina-um-ritmo-razo%C3%A1vel)
 * [9.Envolva-se com a comunidade](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/09.Envolva-se-com-a-comunidade)
-* 10.Refletir
-* 11.Faça várias rodadas
-* 12.Não tenha medo de falhar
-* Recursos Essenciais
-* Comunidades
-* Artigos e Podcasts
-* Inspiração
-* Ferramentas Essenciais
-* Diário
+* [10.Refletir](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/10.Refletir)
+* [11.Faça várias rodadas](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/11.Fa%C3%A7a-v%C3%A1rias-rodadas)
+* [12.Não tenha medo de falhar](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/12.N%C3%A3o-tenha-medo-de-falhar)
+* [Recursos Essenciais](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/Recursos-Essenciais)
+* [Comunidades](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/Comunidades)
+* [Artigos e Podcasts](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/Artigos-e-Podcasts)
+* [Inspiração](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/Inspira%C3%A7%C3%A3o)
+* [Ferramentas Essenciais](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/Ferramentas-Essenciais)
+* [Diário](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/Di%C3%A1rio)
