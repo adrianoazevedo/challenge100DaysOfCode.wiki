@@ -1,11 +1,11 @@
 * [Home](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki)
 * [12 dicas para ajudá-lo a sobreviver e prosperar](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/.Doze-dicas-para-ajudá-lo-a-sobreviver-e-prosperar)
-* 1.Faça um compromisso público
-* 2.Planeje seu desafio
-* 3.Escolha os projetos certos
-* 4.Torne seus projetos públicos
-* 5.Mantenha um diário
-* 6.Rastreie sua codificação
+* [1.Faça um compromisso público](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/1.Fa%C3%A7a-um-compromisso-p%C3%BAblico)
+* [2.Planeje seu desafio](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/2.Planeje-seu-desafio)
+* [3.Escolha os projetos certos](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/3.Escolha-os-projetos-certos)
+* [4.Torne seus projetos públicos](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/4.Torne-seus-projetos-p%C3%BAblicos)
+* [5.Mantenha um diário](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/5.Mantenha-um-di%C3%A1rio)
+* [6.Rastreie sua codificação](https://github.com/adrianoazevedo/challenge100DaysOfCode/wiki/6.Rastreie-sua-codifica%C3%A7%C3%A3o)
 * 7.Não pule dias
 * 8.Defina um ritmo razoável
 * 9.Envolva-se com a comunidade
